@@ -7,7 +7,7 @@ The system uses computer vision and machine learning techniques to detect and tr
 
 By combining OpenCV, MediaPipe, and machine learning-based gesture recognition, AirDraw AI provides an interactive and touchless drawing experience.
 
-🎯 Project Objectives
+# Project Objectives
 
 Develop a touchless drawing application using hand gestures.
 
