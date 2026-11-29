@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-AirDraw AI is a Python-based desktop application that allows users to draw on a digital canvas using hand gestures in front of a webcam, without requiring a mouse, touchscreen, or physical drawing device.
+Air Drawing system is a Python-based desktop application that allows users to draw on a digital canvas using hand gestures in front of a webcam, without requiring a mouse, touchscreen, or physical drawing device.
 
 The system uses computer vision and machine learning techniques to detect and track hand movements, recognize gestures, and translate them into drawing commands in real time.
 
