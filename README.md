@@ -1,4 +1,4 @@
-# AirDraw AI – Air Drawing System
+#  Air Drawing System
 
 ## Project Overview
 
