@@ -6,7 +6,7 @@ Air Drawing system is a Python-based desktop application that allows users to dr
 
 The system uses computer vision and machine learning techniques to detect and track hand movements, recognize gestures, and translate them into drawing commands in real time.
 
-By combining OpenCV, MediaPipe, and machine learning-based gesture recognition, AirDraw AI provides an interactive and touchless drawing experience.
+By combining OpenCV, MediaPipe, and machine learning-based gesture recognition, Air Drawing system provides an interactive and touchless drawing experience.
 
 ## Project Objectives
 
